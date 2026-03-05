@@ -1,7 +1,7 @@
 ---
 date: '2'
 title: 'Flowgenix'
-cover: './flowgenix.png'
+cover: '/images/featured/flowgenix.png'
 github: 'https://github.com/subinsk/flowgenix'
 external: ''
 tech:

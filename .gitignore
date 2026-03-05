@@ -1,11 +1,12 @@
-# Project dependencies
-.cache
+# Dependencies
 node_modules
-yarn-error.log
-package-lock.json
 
-# Build directory
-/public
+# Next.js build output
+.next
+out
+
+# Misc
 .DS_Store
-
 .vscode/
+yarn-error.log
+next-env.d.ts

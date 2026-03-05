@@ -1,7 +1,7 @@
 ---
 date: '1'
 title: 'Secret Share'
-cover: './secret-share.png'
+cover: '/images/featured/secret-share.png'
 github: 'https://github.com/subinsk/secret-share'
 external: 'https://secret-share-web.vercel.app/'
 tech:

@@ -1,6 +1,3 @@
 {
-  "buildCommand": "npm run build:vercel",
-  "outputDirectory": "public",
-  "framework": "gatsby",
-  "installCommand": "npm install --legacy-peer-deps"
+  "framework": "nextjs"
 }

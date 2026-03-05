@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://subinsk.vercel.app
+
+# Sitemaps
+Sitemap: https://subinsk.vercel.app/sitemap.xml

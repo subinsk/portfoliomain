@@ -1,7 +1,7 @@
 ---
 date: '3'
 title: 'The Periodical'
-cover: './the-periodical.png'
+cover: '/images/featured/the-periodical.png'
 github: 'https://github.com/subinsk/theperiodical-admin'
 external: 'https://theperiodical-admin.vercel.app/'
 tech:
