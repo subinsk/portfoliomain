@@ -125,7 +125,7 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['TypeScript', 'React', 'Node.js', 'Docker', 'Next.js', 'GraphQL'];
+  const skills = ['TypeScript', 'React', 'Python', 'Azure DevOps', 'Next.js', 'Docker'];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -135,28 +135,32 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Subin S K and I enjoy creating things that live on the internet. My
-              journey into web development began with the excitement of building quick solutions for
-              hackathons — turns out trying to win overnight coding marathons taught me a lot about
-              thinking fast and building faster!
+              Hello! My name is Subin S K and I enjoy building software that solves real problems. My
+              journey into development started with hackathons — those overnight coding marathons
+              taught me to think fast, ship faster, and never underestimate the power of a good
+              debugging session at 3 AM.
             </p>
 
             <p>
-              Fast-forward to today, and I've had the privilege of working at
+              Fast-forward to today, and I'm working as an Associate Software Engineer at{' '}
+              <a href="https://www.copoint.ai/" target="_blank" rel="noopener noreferrer">
+                CoPoint AI
+              </a>
+              , where I build CI/CD pipelines, secure authentication systems, and data-driven
+              analytics dashboards. Previously, I've worked at{' '}
               <a href="https://hireintel.in/" target="_blank" rel="noopener noreferrer">
-                a growing AI hiring startup
+                an AI hiring startup
               </a>
               ,{' '}
               <a href="https://www.cypherock.com/" rel="noopener noreferrer">
                 a crypto security company
               </a>
-              , and
+              , and{' '}
               <a href="https://www.thedevelopercompany.com/" rel="noopener noreferrer">
                 a tech consultancy
               </a>
-              . My main focus these days is building full-stack applications that are fast,
-              accessible, and user-focused — combining solid backend systems with polished front-end
-              experiences.
+              . I focus on building scalable full-stack applications with robust backends and
+              polished user experiences.
             </p>
 
             <p>Here are a few technologies I've been working with recently:</p>

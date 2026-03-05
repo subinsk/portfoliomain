@@ -3,7 +3,7 @@ date: '2023-10-30'
 title: 'SDE Intern'
 company: 'Cypherock'
 location: 'Bangalore, Karnataka'
-range: 'October 2022 - October 2023'
+range: 'April 2023 - August 2023'
 url: 'https://www.cypherock.com/'
 ---
 
