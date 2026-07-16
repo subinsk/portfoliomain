@@ -1,7 +1,6 @@
 ---
-date: '2'
+date: '2024-11-01'
 title: 'Flowgenix'
-cover: '/images/featured/flowgenix.png'
 github: 'https://github.com/subinsk/flowgenix'
 external: ''
 tech:
@@ -17,6 +16,8 @@ tech:
   - Python
   - Typescript
   - Javascript
+company: 'Personal Project'
+showInProjects: true
 ---
 
 Flowgenix is a modern, full-stack no-code workflow builder that enables users to create intelligent workflows through a visual drag-and-drop interface. Built with AI integration, real-time execution, and enterprise-grade monitoring.

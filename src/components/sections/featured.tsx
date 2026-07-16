@@ -4,6 +4,7 @@ import styled from 'styled-components';
 import sr from '@utils/sr';
 import { srConfig } from '@config';
 import { Icon } from '@components/icons';
+import FeaturedGraphic from '@components/featured-graphic';
 import { usePrefersReducedMotion } from '@hooks';
 import type { ContentItem } from '../../../lib/markdown';
 
@@ -272,6 +273,14 @@ const StyledProject = styled.li`
         }
       }
 
+      &.graphic-link {
+        background-color: transparent;
+
+        &:before {
+          display: none;
+        }
+      }
+
       &:before {
         content: '';
         position: absolute;
@@ -330,7 +339,7 @@ const Featured: React.FC<FeaturedProps> = ({ featuredData }) => {
       <StyledProjectsGrid>
         {featuredData &&
           featuredData.map((project, i) => {
-            const { external, title, tech, github, cover, cta } = project.frontmatter;
+            const { external, title, tech, github, cover, cta, graphic } = project.frontmatter;
 
             return (
               <StyledProject key={i} ref={el => { revealProjects.current[i] = el; }}>
@@ -376,8 +385,10 @@ const Featured: React.FC<FeaturedProps> = ({ featuredData }) => {
                 </div>
 
                 <div className="project-image">
-                  <a href={external ? external : github ? github : '#'}>
-                    {cover && (
+                  <a
+                    href={external ? external : github ? github : '#'}
+                    className={!cover && graphic ? 'graphic-link' : undefined}>
+                    {cover ? (
                       <Image
                         src={cover}
                         alt={title}
@@ -386,6 +397,8 @@ const Featured: React.FC<FeaturedProps> = ({ featuredData }) => {
                         className="img"
                         style={{ width: '100%', height: 'auto' }}
                       />
+                    ) : (
+                      graphic && <FeaturedGraphic variant={graphic} />
                     )}
                   </a>
                 </div>

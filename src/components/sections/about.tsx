@@ -175,7 +175,7 @@ const About: React.FC = () => {
           <div className="wrapper">
             <Image
               className="img"
-              src="/images/me.jpg"
+              src="/images/me.png"
               width={500}
               height={500}
               quality={95}

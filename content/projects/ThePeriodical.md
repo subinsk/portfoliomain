@@ -1,7 +1,6 @@
 ---
-date: '3'
+date: '2024-08-01'
 title: 'The Periodical'
-cover: '/images/featured/the-periodical.png'
 github: 'https://github.com/subinsk/theperiodical-admin'
 external: 'https://theperiodical-admin.vercel.app/'
 tech:
@@ -13,6 +12,8 @@ tech:
   - React
   - Typescript
   - Javascript
+company: 'Personal Project'
+showInProjects: true
 ---
 
 Developed a web app and admin panel for managing newspaper article gists, featuring CRUD, authentication, rich text editing, search, and cloud deployment.
