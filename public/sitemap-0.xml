@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://subinsk.vercel.app/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/archive/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/skills-showcase/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/word-press/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/theming/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/dark-mode/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/accessibility/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/css/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/tags/docker/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/dark-mode-toggle/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/clickable-cards/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/docker-error/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://subinsk.vercel.app/pensieve/wordpress-publish-error/</loc><lastmod>2026-03-05T16:30:48.697Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/</loc><lastmod>2026-07-16T12:05:37.878Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/archive/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/skills-showcase/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/dark-mode-toggle/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/clickable-cards/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/docker-error/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/wordpress-publish-error/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/word-press/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/theming/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/dark-mode/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/accessibility/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/css/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://subinsk.vercel.app/pensieve/tags/docker/</loc><lastmod>2026-07-16T12:05:37.879Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 </urlset>
