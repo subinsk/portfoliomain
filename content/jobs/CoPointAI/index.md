@@ -1,6 +1,6 @@
 ---
 date: '2025-08-30'
-title: 'Associate Software Engineer'
+title: 'Software Engineer I'
 company: 'CoPoint AI'
 location: 'Gurugram, Haryana'
 range: 'August 2025 - Present'

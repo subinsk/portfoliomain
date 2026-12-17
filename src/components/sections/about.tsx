@@ -142,7 +142,7 @@ const About: React.FC = () => {
             </p>
 
             <p>
-              Fast-forward to today, and I'm working as an Associate Software Engineer at{' '}
+              Fast-forward to today, and I'm working as a Software Engineer I at{' '}
               <a href="https://www.copoint.ai/" target="_blank" rel="noopener noreferrer">
                 CoPoint AI
               </a>
